@@ -1,0 +1,501 @@
+merchant_id,merchant_name,category,city,bank,rating
+MRC0001,Merchant_1,Healthcare,Allahabad,Yes Bank,3.9
+MRC0002,Merchant_2,Food & Dining,Kochi,Axis,4.9
+MRC0003,Merchant_3,Groceries,Agra,Yes Bank,3.2
+MRC0004,Merchant_4,Utilities,Howrah,Kotak,2.9
+MRC0005,Merchant_5,Groceries,Vadodara,IndusInd,2.7
+MRC0006,Merchant_6,Food & Dining,Vadodara,PNB,3.2
+MRC0007,Merchant_7,Food & Dining,Rajkot,Kotak,3.7
+MRC0008,Merchant_8,Healthcare,Visakhapatnam,Kotak,4.9
+MRC0009,Merchant_9,Travel,Solapur,IndusInd,4.1
+MRC0010,Merchant_10,Shopping,Hubli,PNB,4.1
+MRC0011,Merchant_11,Education,Varanasi,BOB,3.0
+MRC0012,Merchant_12,Travel,Noida,Canara,3.4
+MRC0013,Merchant_13,Travel,Mysore,Canara,3.5
+MRC0014,Merchant_14,Education,Hubli,IndusInd,4.3
+MRC0015,Merchant_15,Entertainment,Bangalore,ICICI,3.4
+MRC0016,Merchant_16,Healthcare,Allahabad,Yes Bank,5.0
+MRC0017,Merchant_17,Healthcare,Patna,IndusInd,3.8
+MRC0018,Merchant_18,Utilities,Tiruchirappalli,SBI,4.9
+MRC0019,Merchant_19,Groceries,Jaipur,ICICI,4.7
+MRC0020,Merchant_20,Travel,Ghaziabad,HDFC,4.6
+MRC0021,Merchant_21,Recharge & Bills,Mumbai,IndusInd,4.1
+MRC0022,Merchant_22,Utilities,Varanasi,SBI,4.4
+MRC0023,Merchant_23,Recharge & Bills,Kolkata,ICICI,4.7
+MRC0024,Merchant_24,Healthcare,Kolkata,Kotak,3.1
+MRC0025,Merchant_25,Healthcare,Srinagar,Canara,3.9
+MRC0026,Merchant_26,Travel,Mysore,BOB,2.6
+MRC0027,Merchant_27,Fuel,Meerut,Yes Bank,3.0
+MRC0028,Merchant_28,Utilities,Indore,Canara,3.6
+MRC0029,Merchant_29,Travel,Srinagar,HDFC,4.8
+MRC0030,Merchant_30,Travel,Howrah,PNB,3.2
+MRC0031,Merchant_31,Groceries,Vadodara,Canara,3.3
+MRC0032,Merchant_32,Shopping,Thane,Canara,3.4
+MRC0033,Merchant_33,Food & Dining,Vadodara,ICICI,4.5
+MRC0034,Merchant_34,Entertainment,Patna,Kotak,3.7
+MRC0035,Merchant_35,Travel,Nagpur,Canara,4.1
+MRC0036,Merchant_36,Food & Dining,Bareilly,SBI,3.6
+MRC0037,Merchant_37,Utilities,Pune,SBI,3.9
+MRC0038,Merchant_38,Recharge & Bills,Thane,HDFC,3.3
+MRC0039,Merchant_39,Groceries,Bareilly,BOB,3.5
+MRC0040,Merchant_40,Fuel,Jodhpur,Canara,3.5
+MRC0041,Merchant_41,Groceries,Kolkata,PNB,4.5
+MRC0042,Merchant_42,Healthcare,Nashik,HDFC,3.1
+MRC0043,Merchant_43,Entertainment,Chandigarh,Kotak,3.3
+MRC0044,Merchant_44,Food & Dining,Pune,SBI,3.7
+MRC0045,Merchant_45,Entertainment,Hubli,Axis,4.6
+MRC0046,Merchant_46,Food & Dining,Varanasi,IndusInd,2.6
+MRC0047,Merchant_47,Fuel,Vijayawada,IndusInd,3.8
+MRC0048,Merchant_48,Recharge & Bills,Agra,Axis,4.6
+MRC0049,Merchant_49,Fuel,Chennai,Kotak,3.3
+MRC0050,Merchant_50,Recharge & Bills,Faridabad,Yes Bank,3.3
+MRC0051,Merchant_51,Fuel,Ranchi,BOB,4.8
+MRC0052,Merchant_52,Education,Jodhpur,SBI,3.3
+MRC0053,Merchant_53,Education,Meerut,HDFC,3.2
+MRC0054,Merchant_54,Groceries,Rajkot,Canara,4.5
+MRC0055,Merchant_55,Food & Dining,Ludhiana,Kotak,4.0
+MRC0056,Merchant_56,Travel,Noida,IndusInd,4.3
+MRC0057,Merchant_57,Food & Dining,Nagpur,ICICI,4.9
+MRC0058,Merchant_58,Groceries,Patna,Yes Bank,4.9
+MRC0059,Merchant_59,Food & Dining,Solapur,HDFC,3.2
+MRC0060,Merchant_60,Recharge & Bills,Mysore,BOB,3.6
+MRC0061,Merchant_61,Food & Dining,Gurgaon,PNB,4.3
+MRC0062,Merchant_62,Fuel,Chandigarh,Yes Bank,3.3
+MRC0063,Merchant_63,Fuel,Thane,Canara,3.9
+MRC0064,Merchant_64,Healthcare,Agra,Kotak,4.8
+MRC0065,Merchant_65,Recharge & Bills,Nashik,IndusInd,4.8
+MRC0066,Merchant_66,Groceries,Ghaziabad,Kotak,2.9
+MRC0067,Merchant_67,Entertainment,Raipur,ICICI,4.8
+MRC0068,Merchant_68,Fuel,Kanpur,Axis,2.9
+MRC0069,Merchant_69,Education,Rajkot,ICICI,3.8
+MRC0070,Merchant_70,Shopping,Guwahati,IndusInd,3.9
+MRC0071,Merchant_71,Food & Dining,Pune,Yes Bank,3.5
+MRC0072,Merchant_72,Healthcare,Meerut,ICICI,3.7
+MRC0073,Merchant_73,Recharge & Bills,Bangalore,PNB,4.0
+MRC0074,Merchant_74,Shopping,Allahabad,Canara,4.1
+MRC0075,Merchant_75,Groceries,Jodhpur,IndusInd,3.6
+MRC0076,Merchant_76,Entertainment,Allahabad,BOB,4.7
+MRC0077,Merchant_77,Travel,Jodhpur,ICICI,2.7
+MRC0078,Merchant_78,Recharge & Bills,Chennai,PNB,3.3
+MRC0079,Merchant_79,Fuel,Aurangabad,HDFC,4.6
+MRC0080,Merchant_80,Shopping,Bhopal,Yes Bank,3.0
+MRC0081,Merchant_81,Travel,Agra,BOB,5.0
+MRC0082,Merchant_82,Food & Dining,Noida,SBI,4.8
+MRC0083,Merchant_83,Education,Hubli,IndusInd,2.9
+MRC0084,Merchant_84,Shopping,Srinagar,IndusInd,4.0
+MRC0085,Merchant_85,Utilities,Faridabad,Yes Bank,3.0
+MRC0086,Merchant_86,Recharge & Bills,Delhi,ICICI,4.1
+MRC0087,Merchant_87,Recharge & Bills,Ahmedabad,PNB,4.1
+MRC0088,Merchant_88,Food & Dining,Jaipur,BOB,3.6
+MRC0089,Merchant_89,Education,Kanpur,Yes Bank,3.1
+MRC0090,Merchant_90,Education,Aurangabad,Kotak,2.5
+MRC0091,Merchant_91,Recharge & Bills,Guwahati,Axis,3.1
+MRC0092,Merchant_92,Education,Madurai,HDFC,3.1
+MRC0093,Merchant_93,Education,Varanasi,IndusInd,3.8
+MRC0094,Merchant_94,Fuel,Jaipur,SBI,4.9
+MRC0095,Merchant_95,Fuel,Bareilly,BOB,3.1
+MRC0096,Merchant_96,Entertainment,Allahabad,HDFC,4.5
+MRC0097,Merchant_97,Entertainment,Chandigarh,HDFC,2.8
+MRC0098,Merchant_98,Travel,Visakhapatnam,Yes Bank,4.6
+MRC0099,Merchant_99,Entertainment,Ranchi,SBI,4.7
+MRC0100,Merchant_100,Shopping,Hubli,IndusInd,4.4
+MRC0101,Merchant_101,Food & Dining,Solapur,BOB,3.4
+MRC0102,Merchant_102,Utilities,Pimpri,SBI,4.7
+MRC0103,Merchant_103,Food & Dining,Jodhpur,HDFC,3.3
+MRC0104,Merchant_104,Entertainment,Hubli,Canara,2.6
+MRC0105,Merchant_105,Entertainment,Madurai,PNB,3.7
+MRC0106,Merchant_106,Healthcare,Allahabad,PNB,4.6
+MRC0107,Merchant_107,Entertainment,Kolkata,Axis,5.0
+MRC0108,Merchant_108,Fuel,Hubli,Kotak,2.7
+MRC0109,Merchant_109,Utilities,Pimpri,PNB,4.5
+MRC0110,Merchant_110,Shopping,Nashik,PNB,4.8
+MRC0111,Merchant_111,Education,Meerut,PNB,4.4
+MRC0112,Merchant_112,Utilities,Varanasi,PNB,3.1
+MRC0113,Merchant_113,Shopping,Amritsar,Kotak,3.1
+MRC0114,Merchant_114,Food & Dining,Ghaziabad,Canara,4.7
+MRC0115,Merchant_115,Utilities,Nashik,ICICI,3.6
+MRC0116,Merchant_116,Fuel,Guwahati,Yes Bank,4.9
+MRC0117,Merchant_117,Fuel,Lucknow,ICICI,3.4
+MRC0118,Merchant_118,Entertainment,Delhi,Yes Bank,3.1
+MRC0119,Merchant_119,Utilities,Varanasi,BOB,2.7
+MRC0120,Merchant_120,Recharge & Bills,Vijayawada,SBI,2.7
+MRC0121,Merchant_121,Recharge & Bills,Varanasi,SBI,4.6
+MRC0122,Merchant_122,Entertainment,Mumbai,PNB,3.9
+MRC0123,Merchant_123,Entertainment,Surat,Kotak,3.7
+MRC0124,Merchant_124,Healthcare,Madurai,Canara,2.5
+MRC0125,Merchant_125,Groceries,Vijayawada,BOB,4.3
+MRC0126,Merchant_126,Education,Lucknow,Canara,4.3
+MRC0127,Merchant_127,Recharge & Bills,Vijayawada,Yes Bank,5.0
+MRC0128,Merchant_128,Food & Dining,Gurgaon,Axis,4.3
+MRC0129,Merchant_129,Fuel,Hubli,Canara,2.7
+MRC0130,Merchant_130,Education,Ahmedabad,Yes Bank,3.5
+MRC0131,Merchant_131,Utilities,Raipur,IndusInd,4.6
+MRC0132,Merchant_132,Entertainment,Patna,PNB,4.4
+MRC0133,Merchant_133,Recharge & Bills,Rajkot,HDFC,3.6
+MRC0134,Merchant_134,Entertainment,Bangalore,Kotak,4.9
+MRC0135,Merchant_135,Travel,Patna,BOB,2.9
+MRC0136,Merchant_136,Food & Dining,Madurai,HDFC,4.7
+MRC0137,Merchant_137,Food & Dining,Delhi,ICICI,4.8
+MRC0138,Merchant_138,Entertainment,Ranchi,Canara,3.4
+MRC0139,Merchant_139,Food & Dining,Solapur,BOB,2.9
+MRC0140,Merchant_140,Recharge & Bills,Bhopal,ICICI,4.9
+MRC0141,Merchant_141,Entertainment,Kanpur,Kotak,4.5
+MRC0142,Merchant_142,Groceries,Hyderabad,IndusInd,3.1
+MRC0143,Merchant_143,Healthcare,Rajkot,IndusInd,4.9
+MRC0144,Merchant_144,Healthcare,Chandigarh,SBI,4.6
+MRC0145,Merchant_145,Fuel,Tiruchirappalli,HDFC,4.1
+MRC0146,Merchant_146,Entertainment,Bareilly,IndusInd,3.9
+MRC0147,Merchant_147,Education,Guwahati,HDFC,3.7
+MRC0148,Merchant_148,Groceries,Bareilly,ICICI,4.1
+MRC0149,Merchant_149,Food & Dining,Tiruchirappalli,Canara,4.8
+MRC0150,Merchant_150,Food & Dining,Varanasi,Kotak,3.6
+MRC0151,Merchant_151,Entertainment,Srinagar,HDFC,3.5
+MRC0152,Merchant_152,Food & Dining,Delhi,PNB,4.1
+MRC0153,Merchant_153,Fuel,Ghaziabad,Axis,2.9
+MRC0154,Merchant_154,Shopping,Surat,Yes Bank,2.6
+MRC0155,Merchant_155,Food & Dining,Gurgaon,IndusInd,2.5
+MRC0156,Merchant_156,Healthcare,Visakhapatnam,HDFC,4.6
+MRC0157,Merchant_157,Food & Dining,Guwahati,ICICI,4.1
+MRC0158,Merchant_158,Groceries,Noida,BOB,4.2
+MRC0159,Merchant_159,Healthcare,Pune,PNB,5.0
+MRC0160,Merchant_160,Fuel,Gurgaon,PNB,3.0
+MRC0161,Merchant_161,Travel,Thane,IndusInd,4.8
+MRC0162,Merchant_162,Food & Dining,Allahabad,IndusInd,3.0
+MRC0163,Merchant_163,Healthcare,Pimpri,HDFC,4.7
+MRC0164,Merchant_164,Shopping,Raipur,Yes Bank,3.9
+MRC0165,Merchant_165,Groceries,Jaipur,BOB,2.5
+MRC0166,Merchant_166,Utilities,Visakhapatnam,Canara,4.3
+MRC0167,Merchant_167,Education,Surat,BOB,2.5
+MRC0168,Merchant_168,Groceries,Bangalore,HDFC,4.6
+MRC0169,Merchant_169,Shopping,Jodhpur,SBI,2.5
+MRC0170,Merchant_170,Healthcare,Visakhapatnam,SBI,3.6
+MRC0171,Merchant_171,Groceries,Ranchi,Yes Bank,4.5
+MRC0172,Merchant_172,Travel,Allahabad,IndusInd,4.3
+MRC0173,Merchant_173,Fuel,Jodhpur,HDFC,3.7
+MRC0174,Merchant_174,Food & Dining,Nashik,BOB,4.5
+MRC0175,Merchant_175,Travel,Coimbatore,PNB,4.9
+MRC0176,Merchant_176,Entertainment,Bangalore,ICICI,3.2
+MRC0177,Merchant_177,Food & Dining,Aurangabad,Axis,5.0
+MRC0178,Merchant_178,Travel,Visakhapatnam,ICICI,4.7
+MRC0179,Merchant_179,Fuel,Varanasi,Kotak,4.7
+MRC0180,Merchant_180,Recharge & Bills,Visakhapatnam,Yes Bank,3.9
+MRC0181,Merchant_181,Healthcare,Ranchi,IndusInd,4.9
+MRC0182,Merchant_182,Travel,Coimbatore,IndusInd,4.0
+MRC0183,Merchant_183,Healthcare,Faridabad,SBI,4.9
+MRC0184,Merchant_184,Travel,Agra,HDFC,4.8
+MRC0185,Merchant_185,Groceries,Aurangabad,ICICI,4.0
+MRC0186,Merchant_186,Entertainment,Chennai,SBI,3.3
+MRC0187,Merchant_187,Healthcare,Hyderabad,SBI,3.2
+MRC0188,Merchant_188,Groceries,Mysore,Canara,4.0
+MRC0189,Merchant_189,Groceries,Guwahati,Kotak,4.5
+MRC0190,Merchant_190,Entertainment,Rajkot,Axis,4.6
+MRC0191,Merchant_191,Healthcare,Pune,ICICI,4.1
+MRC0192,Merchant_192,Groceries,Visakhapatnam,BOB,3.6
+MRC0193,Merchant_193,Shopping,Kanpur,IndusInd,3.2
+MRC0194,Merchant_194,Shopping,Kolkata,BOB,4.4
+MRC0195,Merchant_195,Entertainment,Meerut,BOB,4.5
+MRC0196,Merchant_196,Travel,Faridabad,Canara,4.2
+MRC0197,Merchant_197,Utilities,Tiruchirappalli,IndusInd,3.7
+MRC0198,Merchant_198,Healthcare,Madurai,BOB,2.8
+MRC0199,Merchant_199,Travel,Agra,PNB,3.2
+MRC0200,Merchant_200,Shopping,Kanpur,ICICI,2.9
+MRC0201,Merchant_201,Fuel,Jodhpur,Canara,3.4
+MRC0202,Merchant_202,Healthcare,Hyderabad,BOB,4.6
+MRC0203,Merchant_203,Utilities,Kochi,ICICI,3.6
+MRC0204,Merchant_204,Groceries,Howrah,Canara,2.6
+MRC0205,Merchant_205,Fuel,Nagpur,HDFC,4.3
+MRC0206,Merchant_206,Utilities,Coimbatore,BOB,3.2
+MRC0207,Merchant_207,Healthcare,Madurai,Axis,3.2
+MRC0208,Merchant_208,Utilities,Hubli,HDFC,4.5
+MRC0209,Merchant_209,Food & Dining,Amritsar,HDFC,2.6
+MRC0210,Merchant_210,Groceries,Hubli,Kotak,2.7
+MRC0211,Merchant_211,Healthcare,Aurangabad,IndusInd,2.5
+MRC0212,Merchant_212,Groceries,Surat,Canara,2.6
+MRC0213,Merchant_213,Utilities,Amritsar,ICICI,2.7
+MRC0214,Merchant_214,Shopping,Nagpur,PNB,4.4
+MRC0215,Merchant_215,Healthcare,Agra,BOB,4.8
+MRC0216,Merchant_216,Utilities,Nashik,Canara,3.2
+MRC0217,Merchant_217,Shopping,Coimbatore,Kotak,4.7
+MRC0218,Merchant_218,Entertainment,Bhopal,HDFC,4.8
+MRC0219,Merchant_219,Recharge & Bills,Meerut,IndusInd,2.7
+MRC0220,Merchant_220,Utilities,Chennai,Axis,5.0
+MRC0221,Merchant_221,Entertainment,Nashik,SBI,3.2
+MRC0222,Merchant_222,Healthcare,Allahabad,Kotak,2.6
+MRC0223,Merchant_223,Education,Vadodara,HDFC,3.2
+MRC0224,Merchant_224,Utilities,Kolkata,PNB,3.7
+MRC0225,Merchant_225,Travel,Chennai,BOB,4.4
+MRC0226,Merchant_226,Healthcare,Bhopal,Canara,4.5
+MRC0227,Merchant_227,Entertainment,Bareilly,IndusInd,4.7
+MRC0228,Merchant_228,Food & Dining,Howrah,Yes Bank,2.7
+MRC0229,Merchant_229,Fuel,Meerut,Yes Bank,3.4
+MRC0230,Merchant_230,Travel,Patna,IndusInd,2.5
+MRC0231,Merchant_231,Utilities,Solapur,ICICI,4.6
+MRC0232,Merchant_232,Utilities,Patna,Yes Bank,2.5
+MRC0233,Merchant_233,Entertainment,Nagpur,Axis,4.5
+MRC0234,Merchant_234,Education,Varanasi,BOB,4.5
+MRC0235,Merchant_235,Utilities,Mysore,SBI,3.4
+MRC0236,Merchant_236,Education,Madurai,HDFC,4.0
+MRC0237,Merchant_237,Recharge & Bills,Gurgaon,BOB,4.5
+MRC0238,Merchant_238,Travel,Vijayawada,BOB,4.9
+MRC0239,Merchant_239,Healthcare,Faridabad,SBI,4.9
+MRC0240,Merchant_240,Travel,Bangalore,BOB,3.9
+MRC0241,Merchant_241,Fuel,Coimbatore,HDFC,3.0
+MRC0242,Merchant_242,Food & Dining,Rajkot,ICICI,4.2
+MRC0243,Merchant_243,Food & Dining,Ahmedabad,IndusInd,2.8
+MRC0244,Merchant_244,Travel,Chandigarh,BOB,3.3
+MRC0245,Merchant_245,Education,Raipur,HDFC,3.1
+MRC0246,Merchant_246,Travel,Visakhapatnam,SBI,4.5
+MRC0247,Merchant_247,Travel,Jodhpur,SBI,3.6
+MRC0248,Merchant_248,Healthcare,Nagpur,SBI,4.3
+MRC0249,Merchant_249,Travel,Varanasi,SBI,3.6
+MRC0250,Merchant_250,Fuel,Chandigarh,BOB,4.4
+MRC0251,Merchant_251,Shopping,Howrah,BOB,4.9
+MRC0252,Merchant_252,Entertainment,Nagpur,SBI,4.8
+MRC0253,Merchant_253,Healthcare,Ahmedabad,PNB,3.4
+MRC0254,Merchant_254,Utilities,Kochi,Kotak,3.9
+MRC0255,Merchant_255,Education,Agra,PNB,3.0
+MRC0256,Merchant_256,Entertainment,Mysore,IndusInd,2.8
+MRC0257,Merchant_257,Healthcare,Nashik,Axis,3.2
+MRC0258,Merchant_258,Food & Dining,Kolkata,Kotak,3.4
+MRC0259,Merchant_259,Entertainment,Raipur,SBI,4.7
+MRC0260,Merchant_260,Recharge & Bills,Ahmedabad,SBI,2.7
+MRC0261,Merchant_261,Food & Dining,Howrah,IndusInd,4.1
+MRC0262,Merchant_262,Groceries,Rajkot,PNB,2.5
+MRC0263,Merchant_263,Shopping,Vijayawada,Kotak,4.4
+MRC0264,Merchant_264,Travel,Pune,PNB,3.0
+MRC0265,Merchant_265,Healthcare,Bareilly,Axis,4.3
+MRC0266,Merchant_266,Education,Noida,IndusInd,3.4
+MRC0267,Merchant_267,Travel,Ghaziabad,HDFC,4.0
+MRC0268,Merchant_268,Food & Dining,Dhanbad,HDFC,4.9
+MRC0269,Merchant_269,Groceries,Jaipur,Canara,3.7
+MRC0270,Merchant_270,Utilities,Vadodara,HDFC,4.7
+MRC0271,Merchant_271,Entertainment,Hyderabad,IndusInd,2.9
+MRC0272,Merchant_272,Shopping,Howrah,SBI,3.1
+MRC0273,Merchant_273,Recharge & Bills,Hyderabad,IndusInd,4.1
+MRC0274,Merchant_274,Entertainment,Mysore,IndusInd,3.5
+MRC0275,Merchant_275,Education,Ghaziabad,HDFC,2.7
+MRC0276,Merchant_276,Travel,Allahabad,Yes Bank,4.3
+MRC0277,Merchant_277,Utilities,Patna,Yes Bank,4.7
+MRC0278,Merchant_278,Entertainment,Ghaziabad,BOB,2.5
+MRC0279,Merchant_279,Shopping,Thane,BOB,2.6
+MRC0280,Merchant_280,Education,Gurgaon,Kotak,3.4
+MRC0281,Merchant_281,Entertainment,Jaipur,Canara,2.9
+MRC0282,Merchant_282,Shopping,Thane,PNB,2.9
+MRC0283,Merchant_283,Groceries,Chandigarh,PNB,4.4
+MRC0284,Merchant_284,Healthcare,Hyderabad,PNB,3.5
+MRC0285,Merchant_285,Utilities,Solapur,ICICI,3.0
+MRC0286,Merchant_286,Entertainment,Kolkata,Axis,4.4
+MRC0287,Merchant_287,Groceries,Jaipur,Yes Bank,4.5
+MRC0288,Merchant_288,Food & Dining,Amritsar,Canara,3.6
+MRC0289,Merchant_289,Shopping,Delhi,Kotak,2.8
+MRC0290,Merchant_290,Entertainment,Kolkata,HDFC,4.0
+MRC0291,Merchant_291,Shopping,Solapur,Yes Bank,4.2
+MRC0292,Merchant_292,Healthcare,Pune,Axis,4.9
+MRC0293,Merchant_293,Travel,Allahabad,Axis,3.2
+MRC0294,Merchant_294,Travel,Ludhiana,Yes Bank,4.4
+MRC0295,Merchant_295,Healthcare,Bangalore,Axis,3.2
+MRC0296,Merchant_296,Utilities,Rajkot,Axis,3.8
+MRC0297,Merchant_297,Shopping,Patna,IndusInd,4.9
+MRC0298,Merchant_298,Entertainment,Nashik,BOB,3.3
+MRC0299,Merchant_299,Healthcare,Agra,IndusInd,2.8
+MRC0300,Merchant_300,Recharge & Bills,Pimpri,Axis,3.9
+MRC0301,Merchant_301,Entertainment,Amritsar,ICICI,4.0
+MRC0302,Merchant_302,Education,Faridabad,SBI,2.5
+MRC0303,Merchant_303,Utilities,Delhi,PNB,2.6
+MRC0304,Merchant_304,Entertainment,Guwahati,Canara,4.8
+MRC0305,Merchant_305,Entertainment,Tiruchirappalli,Kotak,3.1
+MRC0306,Merchant_306,Shopping,Ghaziabad,Canara,3.6
+MRC0307,Merchant_307,Fuel,Meerut,Canara,2.5
+MRC0308,Merchant_308,Fuel,Dhanbad,BOB,3.9
+MRC0309,Merchant_309,Recharge & Bills,Kolkata,IndusInd,3.9
+MRC0310,Merchant_310,Entertainment,Chandigarh,SBI,3.4
+MRC0311,Merchant_311,Shopping,Raipur,Canara,3.3
+MRC0312,Merchant_312,Shopping,Thane,Canara,3.3
+MRC0313,Merchant_313,Fuel,Faridabad,Kotak,3.3
+MRC0314,Merchant_314,Education,Kochi,Canara,4.2
+MRC0315,Merchant_315,Utilities,Mysore,Yes Bank,4.0
+MRC0316,Merchant_316,Healthcare,Bhopal,IndusInd,4.7
+MRC0317,Merchant_317,Recharge & Bills,Aurangabad,PNB,4.4
+MRC0318,Merchant_318,Fuel,Coimbatore,Axis,3.2
+MRC0319,Merchant_319,Food & Dining,Amritsar,HDFC,3.1
+MRC0320,Merchant_320,Groceries,Gurgaon,HDFC,5.0
+MRC0321,Merchant_321,Entertainment,Raipur,PNB,2.7
+MRC0322,Merchant_322,Utilities,Surat,Axis,4.3
+MRC0323,Merchant_323,Fuel,Bareilly,Yes Bank,3.8
+MRC0324,Merchant_324,Travel,Howrah,ICICI,4.4
+MRC0325,Merchant_325,Education,Agra,BOB,3.7
+MRC0326,Merchant_326,Utilities,Vadodara,Axis,4.9
+MRC0327,Merchant_327,Shopping,Ghaziabad,BOB,3.9
+MRC0328,Merchant_328,Travel,Visakhapatnam,Kotak,3.5
+MRC0329,Merchant_329,Travel,Bangalore,Canara,2.8
+MRC0330,Merchant_330,Recharge & Bills,Tiruchirappalli,Axis,4.0
+MRC0331,Merchant_331,Groceries,Kochi,ICICI,4.4
+MRC0332,Merchant_332,Utilities,Varanasi,PNB,2.8
+MRC0333,Merchant_333,Recharge & Bills,Agra,ICICI,2.9
+MRC0334,Merchant_334,Groceries,Solapur,HDFC,3.0
+MRC0335,Merchant_335,Healthcare,Srinagar,PNB,3.7
+MRC0336,Merchant_336,Healthcare,Hubli,PNB,3.0
+MRC0337,Merchant_337,Food & Dining,Madurai,Axis,2.5
+MRC0338,Merchant_338,Travel,Varanasi,SBI,3.5
+MRC0339,Merchant_339,Recharge & Bills,Aurangabad,Kotak,2.6
+MRC0340,Merchant_340,Shopping,Madurai,Kotak,4.8
+MRC0341,Merchant_341,Entertainment,Coimbatore,Canara,5.0
+MRC0342,Merchant_342,Healthcare,Solapur,ICICI,3.5
+MRC0343,Merchant_343,Entertainment,Kolkata,Canara,3.9
+MRC0344,Merchant_344,Education,Solapur,Yes Bank,3.5
+MRC0345,Merchant_345,Healthcare,Surat,SBI,2.6
+MRC0346,Merchant_346,Entertainment,Visakhapatnam,BOB,3.8
+MRC0347,Merchant_347,Travel,Bangalore,Canara,3.1
+MRC0348,Merchant_348,Healthcare,Ahmedabad,IndusInd,4.3
+MRC0349,Merchant_349,Education,Pune,HDFC,4.6
+MRC0350,Merchant_350,Recharge & Bills,Dhanbad,IndusInd,3.8
+MRC0351,Merchant_351,Shopping,Vadodara,Yes Bank,3.2
+MRC0352,Merchant_352,Groceries,Raipur,Yes Bank,4.1
+MRC0353,Merchant_353,Groceries,Amritsar,SBI,2.6
+MRC0354,Merchant_354,Utilities,Kolkata,IndusInd,2.6
+MRC0355,Merchant_355,Travel,Jodhpur,IndusInd,4.7
+MRC0356,Merchant_356,Shopping,Delhi,PNB,3.8
+MRC0357,Merchant_357,Travel,Allahabad,Kotak,4.5
+MRC0358,Merchant_358,Travel,Pimpri,HDFC,4.8
+MRC0359,Merchant_359,Healthcare,Meerut,PNB,3.4
+MRC0360,Merchant_360,Utilities,Chennai,IndusInd,4.8
+MRC0361,Merchant_361,Utilities,Mumbai,Canara,3.2
+MRC0362,Merchant_362,Fuel,Gurgaon,ICICI,4.1
+MRC0363,Merchant_363,Healthcare,Faridabad,Yes Bank,2.9
+MRC0364,Merchant_364,Fuel,Kanpur,Axis,2.7
+MRC0365,Merchant_365,Recharge & Bills,Bangalore,Canara,4.1
+MRC0366,Merchant_366,Utilities,Solapur,ICICI,4.8
+MRC0367,Merchant_367,Shopping,Mysore,Axis,2.6
+MRC0368,Merchant_368,Groceries,Solapur,Yes Bank,2.8
+MRC0369,Merchant_369,Food & Dining,Gurgaon,PNB,2.8
+MRC0370,Merchant_370,Healthcare,Ghaziabad,IndusInd,4.2
+MRC0371,Merchant_371,Food & Dining,Allahabad,Yes Bank,3.9
+MRC0372,Merchant_372,Entertainment,Solapur,Kotak,3.7
+MRC0373,Merchant_373,Food & Dining,Mysore,Kotak,2.6
+MRC0374,Merchant_374,Education,Hyderabad,SBI,3.6
+MRC0375,Merchant_375,Fuel,Nashik,Yes Bank,3.1
+MRC0376,Merchant_376,Shopping,Patna,SBI,3.1
+MRC0377,Merchant_377,Utilities,Allahabad,Axis,3.6
+MRC0378,Merchant_378,Groceries,Bareilly,HDFC,2.6
+MRC0379,Merchant_379,Travel,Indore,Axis,3.2
+MRC0380,Merchant_380,Shopping,Ludhiana,Yes Bank,2.9
+MRC0381,Merchant_381,Education,Srinagar,BOB,4.7
+MRC0382,Merchant_382,Healthcare,Nashik,ICICI,4.0
+MRC0383,Merchant_383,Groceries,Madurai,Kotak,3.2
+MRC0384,Merchant_384,Healthcare,Thane,HDFC,4.8
+MRC0385,Merchant_385,Education,Bareilly,BOB,3.7
+MRC0386,Merchant_386,Groceries,Faridabad,IndusInd,2.9
+MRC0387,Merchant_387,Healthcare,Tiruchirappalli,Canara,4.4
+MRC0388,Merchant_388,Entertainment,Surat,Kotak,5.0
+MRC0389,Merchant_389,Entertainment,Pune,HDFC,3.1
+MRC0390,Merchant_390,Entertainment,Kanpur,PNB,3.9
+MRC0391,Merchant_391,Food & Dining,Indore,SBI,3.2
+MRC0392,Merchant_392,Entertainment,Dhanbad,Canara,2.7
+MRC0393,Merchant_393,Travel,Varanasi,Kotak,2.7
+MRC0394,Merchant_394,Education,Tiruchirappalli,Canara,4.4
+MRC0395,Merchant_395,Travel,Agra,BOB,4.1
+MRC0396,Merchant_396,Fuel,Patna,ICICI,4.7
+MRC0397,Merchant_397,Shopping,Kolkata,Yes Bank,3.6
+MRC0398,Merchant_398,Travel,Varanasi,Canara,3.7
+MRC0399,Merchant_399,Fuel,Surat,SBI,4.5
+MRC0400,Merchant_400,Education,Hubli,Axis,4.6
+MRC0401,Merchant_401,Education,Hubli,BOB,3.4
+MRC0402,Merchant_402,Fuel,Hyderabad,ICICI,2.7
+MRC0403,Merchant_403,Utilities,Hubli,SBI,3.0
+MRC0404,Merchant_404,Education,Rajkot,ICICI,3.2
+MRC0405,Merchant_405,Utilities,Solapur,Kotak,2.9
+MRC0406,Merchant_406,Fuel,Pune,ICICI,4.2
+MRC0407,Merchant_407,Recharge & Bills,Ranchi,Canara,2.7
+MRC0408,Merchant_408,Groceries,Lucknow,ICICI,4.7
+MRC0409,Merchant_409,Groceries,Pimpri,Axis,3.9
+MRC0410,Merchant_410,Shopping,Nagpur,PNB,4.1
+MRC0411,Merchant_411,Utilities,Pimpri,IndusInd,3.0
+MRC0412,Merchant_412,Travel,Aurangabad,ICICI,2.9
+MRC0413,Merchant_413,Education,Chennai,BOB,3.0
+MRC0414,Merchant_414,Travel,Allahabad,SBI,4.1
+MRC0415,Merchant_415,Travel,Vadodara,PNB,4.5
+MRC0416,Merchant_416,Shopping,Nagpur,BOB,4.0
+MRC0417,Merchant_417,Education,Jaipur,PNB,3.0
+MRC0418,Merchant_418,Food & Dining,Ghaziabad,Axis,4.8
+MRC0419,Merchant_419,Travel,Kolkata,SBI,4.6
+MRC0420,Merchant_420,Travel,Rajkot,PNB,3.1
+MRC0421,Merchant_421,Entertainment,Pimpri,ICICI,3.0
+MRC0422,Merchant_422,Entertainment,Dhanbad,IndusInd,3.9
+MRC0423,Merchant_423,Food & Dining,Allahabad,ICICI,4.6
+MRC0424,Merchant_424,Healthcare,Bareilly,HDFC,3.7
+MRC0425,Merchant_425,Recharge & Bills,Hyderabad,ICICI,3.4
+MRC0426,Merchant_426,Healthcare,Allahabad,ICICI,4.1
+MRC0427,Merchant_427,Travel,Solapur,Axis,3.3
+MRC0428,Merchant_428,Groceries,Ahmedabad,PNB,3.7
+MRC0429,Merchant_429,Healthcare,Chandigarh,IndusInd,4.2
+MRC0430,Merchant_430,Recharge & Bills,Agra,Canara,3.9
+MRC0431,Merchant_431,Fuel,Allahabad,BOB,4.2
+MRC0432,Merchant_432,Shopping,Bhopal,ICICI,3.4
+MRC0433,Merchant_433,Recharge & Bills,Meerut,Kotak,2.9
+MRC0434,Merchant_434,Fuel,Mumbai,IndusInd,3.6
+MRC0435,Merchant_435,Entertainment,Thane,ICICI,4.5
+MRC0436,Merchant_436,Travel,Nagpur,BOB,3.3
+MRC0437,Merchant_437,Fuel,Solapur,Canara,4.5
+MRC0438,Merchant_438,Healthcare,Chennai,BOB,3.0
+MRC0439,Merchant_439,Fuel,Bhopal,Canara,4.5
+MRC0440,Merchant_440,Fuel,Pune,BOB,3.6
+MRC0441,Merchant_441,Recharge & Bills,Solapur,SBI,4.8
+MRC0442,Merchant_442,Fuel,Varanasi,Yes Bank,4.9
+MRC0443,Merchant_443,Education,Varanasi,Axis,3.3
+MRC0444,Merchant_444,Healthcare,Delhi,Axis,4.7
+MRC0445,Merchant_445,Healthcare,Faridabad,IndusInd,3.4
+MRC0446,Merchant_446,Food & Dining,Vadodara,Axis,2.7
+MRC0447,Merchant_447,Groceries,Amritsar,HDFC,4.0
+MRC0448,Merchant_448,Food & Dining,Solapur,ICICI,4.0
+MRC0449,Merchant_449,Food & Dining,Howrah,Yes Bank,4.3
+MRC0450,Merchant_450,Groceries,Ghaziabad,Axis,4.7
+MRC0451,Merchant_451,Utilities,Pimpri,Axis,2.9
+MRC0452,Merchant_452,Travel,Pune,Canara,3.1
+MRC0453,Merchant_453,Utilities,Bangalore,HDFC,2.7
+MRC0454,Merchant_454,Utilities,Rajkot,Axis,3.5
+MRC0455,Merchant_455,Utilities,Hubli,Yes Bank,3.6
+MRC0456,Merchant_456,Entertainment,Ranchi,Axis,3.9
+MRC0457,Merchant_457,Shopping,Kanpur,Kotak,3.3
+MRC0458,Merchant_458,Groceries,Surat,Kotak,4.8
+MRC0459,Merchant_459,Food & Dining,Ahmedabad,HDFC,4.7
+MRC0460,Merchant_460,Healthcare,Chandigarh,HDFC,2.8
+MRC0461,Merchant_461,Food & Dining,Mysore,HDFC,4.6
+MRC0462,Merchant_462,Food & Dining,Lucknow,SBI,4.3
+MRC0463,Merchant_463,Travel,Jodhpur,Kotak,4.4
+MRC0464,Merchant_464,Utilities,Nashik,SBI,3.4
+MRC0465,Merchant_465,Fuel,Ghaziabad,HDFC,3.1
+MRC0466,Merchant_466,Groceries,Tiruchirappalli,HDFC,3.4
+MRC0467,Merchant_467,Recharge & Bills,Jodhpur,IndusInd,4.1
+MRC0468,Merchant_468,Entertainment,Thane,IndusInd,3.7
+MRC0469,Merchant_469,Fuel,Meerut,Canara,4.7
+MRC0470,Merchant_470,Shopping,Ghaziabad,HDFC,3.3
+MRC0471,Merchant_471,Travel,Vadodara,HDFC,4.3
+MRC0472,Merchant_472,Healthcare,Ghaziabad,Axis,3.3
+MRC0473,Merchant_473,Shopping,Raipur,Yes Bank,3.4
+MRC0474,Merchant_474,Fuel,Varanasi,PNB,4.8
+MRC0475,Merchant_475,Education,Varanasi,SBI,3.9
+MRC0476,Merchant_476,Food & Dining,Gurgaon,BOB,3.2
+MRC0477,Merchant_477,Education,Tiruchirappalli,HDFC,4.6
+MRC0478,Merchant_478,Shopping,Surat,PNB,4.8
+MRC0479,Merchant_479,Entertainment,Dhanbad,ICICI,3.5
+MRC0480,Merchant_480,Healthcare,Ludhiana,Yes Bank,3.9
+MRC0481,Merchant_481,Healthcare,Noida,Yes Bank,4.0
+MRC0482,Merchant_482,Education,Patna,Kotak,3.3
+MRC0483,Merchant_483,Education,Thane,HDFC,3.6
+MRC0484,Merchant_484,Food & Dining,Bareilly,IndusInd,4.5
+MRC0485,Merchant_485,Travel,Bhopal,Axis,4.9
+MRC0486,Merchant_486,Groceries,Meerut,Canara,2.6
+MRC0487,Merchant_487,Groceries,Chennai,Yes Bank,4.9
+MRC0488,Merchant_488,Travel,Nagpur,Kotak,4.8
+MRC0489,Merchant_489,Healthcare,Noida,Kotak,2.7
+MRC0490,Merchant_490,Travel,Indore,BOB,4.4
+MRC0491,Merchant_491,Entertainment,Jaipur,HDFC,3.1
+MRC0492,Merchant_492,Shopping,Bangalore,IndusInd,3.7
+MRC0493,Merchant_493,Recharge & Bills,Ghaziabad,Kotak,3.2
+MRC0494,Merchant_494,Entertainment,Nashik,ICICI,2.7
+MRC0495,Merchant_495,Fuel,Coimbatore,ICICI,4.0
+MRC0496,Merchant_496,Shopping,Thane,SBI,4.4
+MRC0497,Merchant_497,Healthcare,Rajkot,SBI,2.6
+MRC0498,Merchant_498,Groceries,Ranchi,HDFC,4.6
+MRC0499,Merchant_499,Shopping,Varanasi,HDFC,4.2
+MRC0500,Merchant_500,Food & Dining,Howrah,PNB,4.8
