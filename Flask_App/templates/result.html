@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Churn Prediction Result</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            width: 420px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        h1 { color: #2c3e50; margin-bottom: 25px; font-size: 22px; }
+        .probability {
+            font-size: 64px;
+            font-weight: 700;
+            color: {{ color }};
+            margin: 10px 0;
+        }
+        .label { color: #7f8c8d; font-size: 14px; margin-bottom: 20px; }
+        .risk-badge {
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 25px;
+            color: white;
+            font-weight: 700;
+            font-size: 18px;
+            background: {{ color }};
+            margin-bottom: 25px;
+        }
+        .recommendations {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: left;
+            margin-bottom: 25px;
+        }
+        .recommendations h3 {
+            color: #2c3e50;
+            margin-bottom: 12px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .recommendations li {
+            color: #555;
+            font-size: 13px;
+            margin-bottom: 8px;
+            padding-left: 5px;
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        .back-btn:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>💳 Churn Prediction Result</h1>
+        <div class="probability">{{ probability }}%</div>
+        <div class="label">Churn Probability</div>
+        <div class="risk-badge">{{ emoji }} {{ risk_level }}</div>
+        <div class="recommendations">
+            <h3>📋 Recommended Actions</h3>
+            <ul>
+                {% for rec in recommendations %}
+                <li>{{ rec }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        <a href="/" class="back-btn">← Predict Another User</a>
+    </div>
+</body>
+</html>
